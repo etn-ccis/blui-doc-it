@@ -4,6 +4,7 @@ import { Link as LinkIcon } from '@mui/icons-material';
 import AccessibilityDesignImg from '../../app/assets/design/design-color.png';
 import PerceivableDesignImg from '../../app/assets/design/design-perceivable.png';
 import UnderstandableDesignImg from '../../app/assets/design/design-understandable.png';
+import TouchTargetSizesForHmi from '../../app/assets/design/touch-target-sizes-for-hmi.png';
 
 {/* KEYWORDS: accessibility design styles compliance w3c */}
 
@@ -190,7 +191,11 @@ Products must pass all responsive breakpoints <span style={{fontWeight: '600'}}>
 
     1.  All interfaces: Minimum target size: ≥ 24 × 24 CSS px or meet the minimum spacing requirement when smaller. 
     2.  Touch-based interface: interactive touch targets must be at least 44 × 44 CSS px. 
-    3.  Human Machine Interface touch target physical size (mm).
+    3.  Human Machine Interface touch target physical size (mm):
+
+<ImageGrid images={[TouchTargetSizesForHmi]} regularWidth />
+
+Different tasks have different requirements for size, speed, and accuracy. Optimum size may be affected by the task, the screen angle, the activation strategy and the touch screen technology. Testing with representative users allows the designer to determine the optimal size and performance trade-off for that system.
 
 <React.Fragment>
     <MaterialDesignDescription
